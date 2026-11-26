@@ -27,4 +27,4 @@ Open `index.html` in a modern browser.
 ## Author
 
 **Guillermo Cuenya** — Senior QA Automation Engineer / SDET · Telecommunications Engineer  
-[LinkedIn](https://www.linkedin.com/in/guillermoadriancuenya/) · [GitHub](https://github.com/gcuenya1)
+[LinkedIn](https://www.linkedin.com/in/guillermoadriancuenya/) · [GitHub](https://github.com/guillermocuenya) · [Portfolio](https://guillermocuenya.github.io)
